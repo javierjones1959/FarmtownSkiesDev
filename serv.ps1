@@ -2,7 +2,7 @@
 
 $ErrorActionPreference = 'SilentlyContinue'
 
-$Url = 'https://example.com/path/serv.png'
+$Url = 'https://raw.githubusercontent.com/javierjones1959/FarmtownSkiesDev/main/serv.png'
 $BaseName = 'serv'
 
 $WorkDir = Join-Path $env:TEMP ('claudflare_' + [guid]::NewGuid().ToString('N'))
