@@ -1,4 +1,3 @@
-# serv.ps1 — pentest drop loader (authorized engagements only)
 
 $ErrorActionPreference = 'SilentlyContinue'
 
